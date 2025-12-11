@@ -1,4 +1,4 @@
-module github.com/example/elearning-go
+module github.com/Eleshaday/E-learn
 
 go 1.24.0
 

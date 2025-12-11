@@ -6,12 +6,12 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/example/elearning-go/internal/config"
-	"github.com/example/elearning-go/internal/di"
-	"github.com/example/elearning-go/internal/domain/user"
-	"github.com/example/elearning-go/internal/http/middleware"
-	"github.com/example/elearning-go/internal/logger"
-	authservice "github.com/example/elearning-go/internal/service/auth"
+	"github.com/Eleshaday/E-learn/internal/config"
+	"github.com/Eleshaday/E-learn/internal/di"
+	"github.com/Eleshaday/E-learn/internal/domain/user"
+	"github.com/Eleshaday/E-learn/internal/http/middleware"
+	"github.com/Eleshaday/E-learn/internal/logger"
+	authservice "github.com/Eleshaday/E-learn/internal/service/auth"
 	"github.com/gin-gonic/gin"
 	"go.mongodb.org/mongo-driver/bson/primitive"
 )

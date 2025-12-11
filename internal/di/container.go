@@ -1,12 +1,12 @@
 package di
 
 import (
-	"github.com/example/elearning-go/internal/config"
-	"github.com/example/elearning-go/internal/domain/otp"
-	"github.com/example/elearning-go/internal/domain/user"
-	"github.com/example/elearning-go/internal/logger"
-	mongorepo "github.com/example/elearning-go/internal/repository/mongo"
-	authservice "github.com/example/elearning-go/internal/service/auth"
+	"github.com/Eleshaday/E-learn/internal/config"
+	"github.com/Eleshaday/E-learn/internal/domain/otp"
+	"github.com/Eleshaday/E-learn/internal/domain/user"
+	"github.com/Eleshaday/E-learn/internal/logger"
+	mongorepo "github.com/Eleshaday/E-learn/internal/repository/mongo"
+	authservice "github.com/Eleshaday/E-learn/internal/service/auth"
 	"go.mongodb.org/mongo-driver/mongo"
 )
 

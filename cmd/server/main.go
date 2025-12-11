@@ -8,10 +8,10 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/example/elearning-go/internal/config"
-	"github.com/example/elearning-go/internal/database"
-	"github.com/example/elearning-go/internal/logger"
-	"github.com/example/elearning-go/internal/server"
+	"github.com/Eleshaday/E-learn/internal/config"
+	"github.com/Eleshaday/E-learn/internal/database"
+	"github.com/Eleshaday/E-learn/internal/logger"
+	"github.com/Eleshaday/E-learn/internal/server"
 )
 
 func main() {

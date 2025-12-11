@@ -3,9 +3,9 @@ package server
 import (
 	"context"
 
-	"github.com/example/elearning-go/internal/di"
-	"github.com/example/elearning-go/internal/http/handlers/auth"
-	"github.com/example/elearning-go/internal/http/handlers/health"
+	"github.com/Eleshaday/E-learn/internal/di"
+	"github.com/Eleshaday/E-learn/internal/http/handlers/auth"
+	"github.com/Eleshaday/E-learn/internal/http/handlers/health"
 	"github.com/gin-gonic/gin"
 	"go.mongodb.org/mongo-driver/mongo"
 )

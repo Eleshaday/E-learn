@@ -5,11 +5,11 @@ import (
 	"errors"
 	"time"
 
-	"github.com/example/elearning-go/internal/config"
-	"github.com/example/elearning-go/internal/domain/otp"
-	"github.com/example/elearning-go/internal/domain/user"
-	"github.com/example/elearning-go/internal/logger"
-	"github.com/example/elearning-go/internal/utils/password"
+	"github.com/Eleshaday/E-learn/internal/config"
+	"github.com/Eleshaday/E-learn/internal/domain/otp"
+	"github.com/Eleshaday/E-learn/internal/domain/user"
+	"github.com/Eleshaday/E-learn/internal/logger"
+	"github.com/Eleshaday/E-learn/internal/utils/password"
 	"github.com/golang-jwt/jwt/v5"
 	"go.mongodb.org/mongo-driver/bson/primitive"
 )

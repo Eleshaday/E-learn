@@ -3,7 +3,7 @@ package mongo
 import (
 	"context"
 
-	"github.com/example/elearning-go/internal/domain/course"
+	"github.com/Eleshaday/E-learn/internal/domain/course"
 	"go.mongodb.org/mongo-driver/bson"
 	"go.mongodb.org/mongo-driver/bson/primitive"
 	"go.mongodb.org/mongo-driver/mongo"

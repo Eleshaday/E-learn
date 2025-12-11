@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/example/elearning-go/internal/utils/random"
+	"github.com/Eleshaday/E-learn/internal/utils/random"
 	"go.mongodb.org/mongo-driver/bson"
 	"go.mongodb.org/mongo-driver/bson/primitive"
 	"go.mongodb.org/mongo-driver/mongo"

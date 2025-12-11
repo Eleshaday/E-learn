@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/example/elearning-go/internal/config"
-	"github.com/example/elearning-go/internal/di"
-	"github.com/example/elearning-go/internal/logger"
+	"github.com/Eleshaday/E-learn/internal/config"
+	"github.com/Eleshaday/E-learn/internal/di"
+	"github.com/Eleshaday/E-learn/internal/logger"
 	"github.com/gin-gonic/gin"
 	"go.mongodb.org/mongo-driver/mongo"
 )
