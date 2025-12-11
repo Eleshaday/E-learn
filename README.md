@@ -119,7 +119,4 @@ Run with specific port:
 PORT=3000 go run cmd/server/main.go
 ```
 
-## License
-
-[Your License Here]
 
