@@ -2,6 +2,7 @@ package otp
 
 import (
 	"context"
+	"fmt"
 	"time"
 
 	"github.com/Eleshaday/E-learn/internal/utils/random"
@@ -77,5 +78,5 @@ func (s *Service) generateUniqueCode(ctx context.Context) (string, error) {
 			return code, nil
 		}
 	}
-	return "", mongo.CommandError{Message: "unable to generate unique otp"}
+	return "", fmt.Errorf("unable to generate unique otp after 5 attempts")
 }
